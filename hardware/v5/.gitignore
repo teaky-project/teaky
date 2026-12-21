@@ -1,0 +1,17 @@
+Teaky-backups/
+fp-info-cache
+_autosave*
+\#auto_saved_files\#
+*bak
+*.xml
+.ipynb_checkpoints
+~*
+*-erc.txt
+*-drc.txt
+kibot_errors.filter
+/Teaky.csv
+/Teaky.bak
+/Teaky.kicad_prl
+/Teaky_bom_.csv
+*.swp
+*.swo

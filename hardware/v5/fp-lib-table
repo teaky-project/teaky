@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Teaky") (type "KiCad") (uri "${KIPRJMOD}/../Teaky.pretty") (options "") (descr "Teaky footprints"))
+)

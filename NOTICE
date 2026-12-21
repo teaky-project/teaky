@@ -1,0 +1,55 @@
+Teaky hardware design files
+Copyright (c) 2026 osdyne
+
+Project license
+---------------
+
+Except for third-party material identified below, the Teaky hardware design
+files in this repository are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+Full legal text: LICENSE
+License summary: https://creativecommons.org/licenses/by-sa/4.0/
+
+Attribution requirements
+------------------------
+
+You must give appropriate credit to the Teaky project / osdyne, provide a link
+to the license, and indicate if changes were made. If you remix, transform, or
+build upon the material, you must distribute your contributions under the same
+license as the original.
+
+Third-party notices
+-------------------
+
+KiCad libraries (CC BY-SA 4.0)
+- This project uses and embeds symbols from KiCad's official libraries:
+  Connector, Device, Diode, Regulator_Switching, Sensor_Motion, Transistor_FET,
+  and power.
+- It uses or embeds footprints from KiCad's official libraries: Capacitor_SMD,
+  Diode_SMD, Inductor_SMD, Package_LGA, Package_SO, Package_TO_SOT_SMD, and
+  Resistor_SMD.
+- Teaky.pretty/LED_0603_1608Metric.kicad_mod is derived from the KiCad library
+  footprint of the same name.
+- Standard KiCad 3D models are referenced by the standard footprints.
+- KiCad Libraries are copyright the KiCad Libraries Team and contributors and
+  are licensed under CC BY-SA 4.0:
+  https://www.kicad.org/libraries/license/
+- Teaky modifies some copied symbols, footprints, and metadata (for example,
+  footprint/value/metadata cleanup and 3D model replacement).
+
+LCSC / JLCPCB / EasyEDA library data
+- Some component metadata includes LCSC/JLCPCB part numbers and links to
+  LCSC/JLCPCB-hosted datasheets. The datasheets themselves are not included in
+  this repository.
+
+Silkscreen graphics
+- The embedded kibuzzard-* silkscreen footprints were generated with KiBuzzard
+  and use glyph outlines from Ubuntu Mono (Ubuntu Font Licence 1.0, Copyright
+  Canonical Ltd.).
+
+Trademarks
+- Product names, company names, logos, and trademarks appearing in the design
+  files (including osdyne, Espressif, Quectel, XKB Connectivity, Samsung, and
+  others) remain the property of their respective owners. Their appearance does
+  not imply endorsement.
